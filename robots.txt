@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://labowoy.github.io/labowoy/sitemap.txt
